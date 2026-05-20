@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+
+EDITOR_FILE="$HOME/.config/ml4w/settings/editor.sh"
+
+if [ -f "$EDITOR_FILE" ]; then
+    EDITOR_BIN=$(cat "$EDITOR_FILE" | tr -d '\n' | tr -d '\r')
+    if [ -n "$EDITOR_BIN" ]; then
+        hyprctl setenv EDITOR "$EDITOR_BIN"
+        hyprctl setenv VISUAL "$EDITOR_BIN"
+    fi
+fi

@@ -190,6 +190,15 @@
       "mode": "overwrite",
       "default": "kitty"
     },{
+      "name": "Default Editor",
+      "id": "default_editor",
+      "instructions": "Enter the command to execute the editor",
+      "file": "~/.config/ml4w/settings/editor.sh",
+      "type": "textfield",
+      "mode": "overwrite",
+      "default": "nvim",
+      "post_command": "bash ~/.config/ml4w/scripts/ml4w-set-editor"
+    },{
       "name": "Default Browser",
       "id": "default_browser",
       "instructions": "Enter the command to execute the browser",
